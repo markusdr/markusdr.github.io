@@ -13,7 +13,7 @@
     </image>
     
     <item>
-      <title> Others</title>
+      <title> others</title>
       <link>/authors/others/</link>
       <pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate>
       <guid>/authors/others/</guid>
@@ -141,10 +141,10 @@
     </item>
     
     <item>
-      <title>Leonardo FR Ribeiro</title>
-      <link>/authors/leonardo-fr-ribeiro/</link>
+      <title>Leonardo F. R. Ribeiro</title>
+      <link>/authors/leonardo-f.-r.-ribeiro/</link>
       <pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate>
-      <guid>/authors/leonardo-fr-ribeiro/</guid>
+      <guid>/authors/leonardo-f.-r.-ribeiro/</guid>
       <description></description>
     </item>
     
@@ -393,14 +393,6 @@
       <link>/authors/jonathan-pilault/</link>
       <pubDate>Sun, 01 Jan 2023 00:00:00 +0000</pubDate>
       <guid>/authors/jonathan-pilault/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Leonardo F. R. Ribeiro</title>
-      <link>/authors/leonardo-f.-r.-ribeiro/</link>
-      <pubDate>Sun, 01 Jan 2023 00:00:00 +0000</pubDate>
-      <guid>/authors/leonardo-f.-r.-ribeiro/</guid>
       <description></description>
     </item>
     

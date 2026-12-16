@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title> Others | Markus Dreyer</title>
+    <title> others | Markus Dreyer</title>
     <link>/authors/others/</link>
       <atom:link href="/authors/others/index.xml" rel="self" type="application/rss+xml" />
-    <description> Others</description>
+    <description> others</description>
     <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Wed, 01 Jan 2025 00:00:00 +0000</lastBuildDate>
     <image>
       <url>/img/icon-192.png</url>
-      <title> Others</title>
+      <title> others</title>
       <link>/authors/others/</link>
     </image>
     
