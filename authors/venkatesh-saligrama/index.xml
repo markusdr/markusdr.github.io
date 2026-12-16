@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Venkatesh Saligrama | Markus Dreyer</title>
+    <link>/authors/venkatesh-saligrama/</link>
+      <atom:link href="/authors/venkatesh-saligrama/index.xml" rel="self" type="application/rss+xml" />
+    <description>Venkatesh Saligrama</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Wed, 01 Jul 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>/img/icon-192.png</url>
+      <title>Venkatesh Saligrama</title>
+      <link>/authors/venkatesh-saligrama/</link>
+    </image>
+    
+    <item>
+      <title>DeepFact: Co-Evolving Benchmarks and Agents for Deep Research Factuality</title>
+      <link>/publication/huang-2026-deepfact/</link>
+      <pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
+      <guid>/publication/huang-2026-deepfact/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

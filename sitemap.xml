@@ -3,12 +3,87 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   
   <url>
-    <loc>/authors/others/</loc>
-    <lastmod>2026-02-21T12:04:53-08:00</lastmod>
+    <loc>/publication_types/1/</loc>
+    <lastmod>2026-12-15T00:00:00-08:00</lastmod>
   </url>
   
   <url>
-    <loc>/publication_types/1/</loc>
+    <loc>/authors/</loc>
+    <lastmod>2026-12-15T00:00:00-08:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>/authors/bhuwan-dhingra/</loc>
+    <lastmod>2026-12-15T00:00:00-08:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>/publication/huang-2026-deepfact/</loc>
+    <lastmod>2026-12-15T00:00:00-08:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>/tags/evaluation/</loc>
+    <lastmod>2026-12-15T00:00:00-08:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>/tags/factuality/</loc>
+    <lastmod>2026-12-15T00:00:00-08:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>/tags/large-language-models/</loc>
+    <lastmod>2026-12-15T00:00:00-08:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>/authors/leonardo-f.-r.-ribeiro/</loc>
+    <lastmod>2026-12-15T00:00:00-08:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>/</loc>
+    <lastmod>2026-12-15T00:00:00-08:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>/authors/markus-dreyer/</loc>
+    <lastmod>2026-12-15T00:00:00-08:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>/authors/momchil-hardalov/</loc>
+    <lastmod>2026-12-15T00:00:00-08:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>/publication_types/</loc>
+    <lastmod>2026-12-15T00:00:00-08:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>/publication/</loc>
+    <lastmod>2026-12-15T00:00:00-08:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>/tags/</loc>
+    <lastmod>2026-12-15T00:00:00-08:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>/authors/venkatesh-saligrama/</loc>
+    <lastmod>2026-12-15T00:00:00-08:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>/authors/yukun-huang/</loc>
+    <lastmod>2026-12-15T00:00:00-08:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>/authors/others/</loc>
     <lastmod>2026-02-21T12:04:53-08:00</lastmod>
   </url>
   
@@ -83,11 +158,6 @@
   </url>
   
   <url>
-    <loc>/authors/</loc>
-    <lastmod>2026-02-21T12:11:37-08:00</lastmod>
-  </url>
-  
-  <url>
     <loc>/authors/can-liu/</loc>
     <lastmod>2026-02-21T12:11:37-08:00</lastmod>
   </url>
@@ -95,11 +165,6 @@
   <url>
     <loc>/publication/chandrahasan-2025-deep/</loc>
     <lastmod>2026-02-21T12:04:53-08:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>/tags/evaluation/</loc>
-    <lastmod>2026-02-21T12:04:54-08:00</lastmod>
   </url>
   
   <url>
@@ -113,28 +178,8 @@
   </url>
   
   <url>
-    <loc>/tags/large-language-models/</loc>
-    <lastmod>2026-02-21T12:04:54-08:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>/authors/leonardo-f.-r.-ribeiro/</loc>
-    <lastmod>2026-02-21T12:04:54-08:00</lastmod>
-  </url>
-  
-  <url>
     <loc>/authors/lucy-mo/</loc>
     <lastmod>2026-02-21T12:04:53-08:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>/</loc>
-    <lastmod>2026-02-21T12:11:37-08:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>/authors/markus-dreyer/</loc>
-    <lastmod>2026-02-21T12:11:37-08:00</lastmod>
   </url>
   
   <url>
@@ -173,16 +218,6 @@
   </url>
   
   <url>
-    <loc>/publication_types/</loc>
-    <lastmod>2026-02-21T12:11:37-08:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>/publication/</loc>
-    <lastmod>2026-02-21T12:11:37-08:00</lastmod>
-  </url>
-  
-  <url>
     <loc>/tags/question-answering/</loc>
     <lastmod>2026-02-21T12:04:53-08:00</lastmod>
   </url>
@@ -199,11 +234,6 @@
   
   <url>
     <loc>/tags/summarization/</loc>
-    <lastmod>2026-02-21T12:11:37-08:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>/tags/</loc>
     <lastmod>2026-02-21T12:11:37-08:00</lastmod>
   </url>
   
@@ -334,11 +364,6 @@
   
   <url>
     <loc>/publication/dreyer-etal-2023-evaluating/</loc>
-    <lastmod>2023-11-24T17:00:53-08:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>/tags/factuality/</loc>
     <lastmod>2023-11-24T17:00:53-08:00</lastmod>
   </url>
   

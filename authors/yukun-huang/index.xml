@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Yukun Huang | Markus Dreyer</title>
+    <link>/authors/yukun-huang/</link>
+      <atom:link href="/authors/yukun-huang/index.xml" rel="self" type="application/rss+xml" />
+    <description>Yukun Huang</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Wed, 01 Jul 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>/img/icon-192.png</url>
+      <title>Yukun Huang</title>
+      <link>/authors/yukun-huang/</link>
+    </image>
+    
+    <item>
+      <title>DeepFact: Co-Evolving Benchmarks and Agents for Deep Research Factuality</title>
+      <link>/publication/huang-2026-deepfact/</link>
+      <pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
+      <guid>/publication/huang-2026-deepfact/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

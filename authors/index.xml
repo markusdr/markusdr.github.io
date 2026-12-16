@@ -5,7 +5,7 @@
     <link>/authors/</link>
       <atom:link href="/authors/index.xml" rel="self" type="application/rss+xml" />
     <description>Authors</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Wed, 01 Jan 2025 00:00:00 +0000</lastBuildDate>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Wed, 01 Jul 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>/img/icon-192.png</url>
       <title>Authors</title>
@@ -13,7 +13,55 @@
     </image>
     
     <item>
-      <title> others</title>
+      <title>Bhuwan Dhingra</title>
+      <link>/authors/bhuwan-dhingra/</link>
+      <pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
+      <guid>/authors/bhuwan-dhingra/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Leonardo F. R. Ribeiro</title>
+      <link>/authors/leonardo-f.-r.-ribeiro/</link>
+      <pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
+      <guid>/authors/leonardo-f.-r.-ribeiro/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Markus Dreyer</title>
+      <link>/authors/markus-dreyer/</link>
+      <pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
+      <guid>/authors/markus-dreyer/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Momchil Hardalov</title>
+      <link>/authors/momchil-hardalov/</link>
+      <pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
+      <guid>/authors/momchil-hardalov/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Venkatesh Saligrama</title>
+      <link>/authors/venkatesh-saligrama/</link>
+      <pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
+      <guid>/authors/venkatesh-saligrama/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Yukun Huang</title>
+      <link>/authors/yukun-huang/</link>
+      <pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
+      <guid>/authors/yukun-huang/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title> Others</title>
       <link>/authors/others/</link>
       <pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate>
       <guid>/authors/others/</guid>
@@ -141,26 +189,10 @@
     </item>
     
     <item>
-      <title>Leonardo F. R. Ribeiro</title>
-      <link>/authors/leonardo-f.-r.-ribeiro/</link>
-      <pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate>
-      <guid>/authors/leonardo-f.-r.-ribeiro/</guid>
-      <description></description>
-    </item>
-    
-    <item>
       <title>Lucy Mo</title>
       <link>/authors/lucy-mo/</link>
       <pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate>
       <guid>/authors/lucy-mo/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Markus Dreyer</title>
-      <link>/authors/markus-dreyer/</link>
-      <pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate>
-      <guid>/authors/markus-dreyer/</guid>
       <description></description>
     </item>
     
